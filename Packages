@@ -1,0 +1,19 @@
+Package: apex-desktop
+Architecture: all
+Version: 1.0.2+feed146
+Priority: optional
+Section: x11
+Maintainer: ApexOS <apex@localhost>
+Depends: python3, python3-gi, gir1.2-gtk-3.0
+Filename: ./apex-desktop_1.0.2+feed146_all.deb
+Size: 38598
+MD5sum: 9e973f5c26c721bb5a66c1a997db7589
+SHA1: 2b3d5157d29ac4dc6ce1dd4ee3c1c3fb32fd9f24
+SHA256: 049ed93cb5be2629303088ef227f4050e3938130ac57f15cf3fb62c7998a7ff8
+SHA512: ace90ab7c849eb3e435ce11114a373fd3b959384860385e88e9ece8d1f404b45ca0ed9cf89cbc2636e0864002bf8d64c3f6d3e73bd44bfd280faf1969e34748b
+Description: ApexOS desktop pieces
+ The shell, the settings window, the welcome, the update window and the
+ installer helper that make an ApexOS install an ApexOS install. They live in
+ a package so an installed system can receive fixes through the update window
+ instead of having to be reinstalled.
+
